@@ -2,7 +2,8 @@
  "alerts": {
   "2026-12-03": 1,
   "2026-12-08": 1,
-  "2026-12-16": 1
+  "2026-12-16": 1,
+  "2026-12-17": 1
  },
  "titles": {
   "10 years after stop training radiologists ai fails 81 93 of full ct reports": "2026-12-16T15:42:00.591854+00:00",
@@ -196,9 +197,9 @@
   "instinct brings its ai agent to google messages with rcs support": "2026-12-10T20:24:56.859853+00:00",
   "interesting fact nvidia took enron s place on the s p 500": "2026-12-09T18:34:10.111938+00:00",
   "introducing diffusers js local image video and music generation in your browser": "2026-12-16T00:49:41.361601+00:00",
+  "introducing embeddinggemma for biomedicine": "2026-12-17T19:44:35.077280+00:00",
   "introducing gpt 6 3 astra": "2026-12-11T21:32:27.373859+00:00",
   "introducing mid conversation instructions in the gemini api": "2026-12-04T05:38:24.492113+00:00",
-  "intuit and openai build nightfalcon to secure complex workflows": "2026-12-03T17:17:45.623534+00:00",
   "investing in san francisco": "2026-12-10T20:24:56.859853+00:00",
   "is your son an open source ai hacker": "2026-12-11T21:32:27.373859+00:00",
   "jackwener opencli": "2026-12-08T16:03:52.546858+00:00",
@@ -383,6 +384,7 @@
   "tokenizers v1 0 0 faster correct everywhere": "2026-12-16T15:42:00.591854+00:00",
   "training the next olmo with google cloud tpus": "2026-12-10T20:24:56.859853+00:00",
   "trump is flip flopping on jensen huang or is he": "2026-12-05T13:54:32.711956+00:00",
+  "try the new google finance app on ios for real time market data and instant insi": "2026-12-17T19:44:35.077280+00:00",
   "try your google ai ultra plan in eligible coding agents": "2026-12-10T20:24:56.859853+00:00",
   "tsmc adds 100b to arizona factory because everyone is thirsty for chips": "2026-12-05T13:54:32.711956+00:00",
   "tt a1i archify": "2026-12-09T18:34:10.111938+00:00",
@@ -417,9 +419,10 @@
   "zed industries gpui": "2026-12-12T20:15:56.384291+00:00",
   "zhouxiaoka autoclip": "2026-12-04T05:38:24.492113+00:00",
   "zoox co founder s newest project is a shape shifting delivery robot": "2026-12-12T20:15:56.384291+00:00",
-  "إطلاق أداة nightfalcon الأمنية بالتعاون بين إنتويت وأوبن إيه آي": "2026-12-03T17:17:45.623534+00:00",
   "إطلاق تقنية الدفاع السيبراني gemini titanium": "2026-12-16T17:14:07.878346+00:00",
-  "إطلاق نموذج الصور nano banana 3": "2026-12-08T18:24:27.287301+00:00"
+  "إطلاق نموذج embeddinggemma للطب الحيوي": "2026-12-17T19:44:35.077280+00:00",
+  "إطلاق نموذج الصور nano banana 3": "2026-12-08T18:24:27.287301+00:00",
+  "تطبيق google finance الجديد لنظام ios": "2026-12-17T19:44:35.077280+00:00"
  },
  "urls": {
   "https://ai-killchain.airwars.org": "2026-12-04T05:38:24.492113+00:00",
@@ -448,6 +451,8 @@
   "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": "2026-12-04T05:38:24.492113+00:00",
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": "2026-12-10T20:24:56.859853+00:00",
   "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": "2026-12-08T16:03:52.546858+00:00",
+  "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17T19:44:35.077280+00:00",
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": "2026-12-17T19:44:35.077280+00:00",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "2026-12-08T18:24:27.287301+00:00",
   "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/": "2026-12-10T20:24:56.859853+00:00",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "2026-12-09T18:34:10.111938+00:00",
@@ -599,7 +604,6 @@
   "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/": "2026-12-10T20:24:56.859853+00:00",
   "https://openai.com/business/customer-stories/coderabbit-design-production-codex": "2026-12-14T21:48:40.914895+00:00",
   "https://openai.com/business/customer-stories/deutsche-telekom-iaw": "2026-12-16T15:42:00.591854+00:00",
-  "https://openai.com/business/customer-stories/intuit": "2026-12-03T17:17:45.623534+00:00",
   "https://openai.com/business/customer-stories/meesho-code-review-codex": "2026-12-16T00:49:41.361601+00:00",
   "https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11T21:32:27.373859+00:00",
   "https://openai.com/business/customer-stories/perfectted": "2026-12-17T11:19:44.367568+00:00",
